@@ -37,7 +37,7 @@ We have configured this for Minecraft 1.21.1 and includes compatibility fixes fo
 
 | File | VirusTotal Link |
 |---|---|
-| Nightfall Modpack Installer |  [View Scan](https://www.virustotal.com/gui/file/244f0396a38bb7e4283843ac6b5cb2fbeb5d4e70068327eccd63c5926da6cb5c?nocache=1) |
+| DTC Modpack Installer |  [View Scan](https://www.virustotal.com/gui/file/244f0396a38bb7e4283843ac6b5cb2fbeb5d4e70068327eccd63c5926da6cb5c?nocache=1) |
 | TLauncher | [View Scan](https://www.virustotal.com/gui/file/0619bd07d3183a8ae0cb1be408c6ad32295d47ddd666b2d51edd4d5f5d211227) |
 | Modpack Version 1-A | [View Scan](https://www.virustotal.com/gui/file/a69bacf9e02d80f9b3b4ee20a6d488c6c299b9cd85b04bad2a6597a067343f0c?nocache=1) |
 | Modpack Version 2-A | [View Scan](https://www.virustotal.com/gui/file/52284776860f3bb5670fbdc014497f896139edcb37246244968b9fc2edd5c9d4?nocache=1) |
@@ -77,7 +77,7 @@ We have configured this for Minecraft 1.21.1 and includes compatibility fixes fo
 
 | Setup | Link |
 |---|---|
-| Nightfall Modpack Installer(Windows Only) | [Download](https://github.com/AkkshathKL/MC-1.21.1-Fabric-Java-Client/raw/refs/heads/main/Nightfall%20Modpack%20Installer.exe)
+| DTC Modpack Installer(Windows Only) | [Download](https://github.com/AkkshathKL/MC-1.21.1-Fabric-Java-Client/raw/refs/heads/main/DTC%20Modpack%20Installer.exe)
 | Low End Devices (TLauncher Only) | [Download](https://github.com/AkkshathKL/MC-1.21.1-Fabric-Java-Client/releases/tag/Low_End_Devices_Win11) |
 | High End Devices (TLauncher Only) | [Download](https://github.com/AkkshathKL/MC-1.21.1-Fabric-Java-Client/releases/tag/High_End_Devices_Win11) |
 | For other Launchers / Official MC, not for TLauncher | [Download](https://github.com/AkkshathKL/MC-1.21.1-Fabric-Java-Client/releases/tag/Multi_Distribution_Win11) |
